@@ -1,0 +1,10 @@
+[virt-viewer]
+type=vnc
+title=SAE FINAL linux
+host=one-dell2
+port=12803
+proxy=http://one-frontend:29876?token=ytu33l73gllb5p155imh
+fullscreen=0
+toggle-fullscreen=shift+f11
+release-cursor=shift+f12
+secure-attention=ctrl+alt+end
